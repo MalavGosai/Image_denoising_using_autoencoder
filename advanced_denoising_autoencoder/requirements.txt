@@ -1,0 +1,5 @@
+tensorflow>=2.16   # Keras 3 required (tested with 2.21)
+numpy>=1.26
+matplotlib>=3.8
+pillow>=10.0
+pytest>=8.0         # only needed to run the tests
